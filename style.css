@@ -1,0 +1,203 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: all .2s linear;
+
+}
+
+html{
+    overflow: hidden;
+    scroll-padding-top: 4rem;
+    scroll-behavior: smooth;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: .5rem;
+    background: orange;
+    padding: .5rem 0;
+    border: .2rem solid orange;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn:hover{
+    background: rgba(0, 0, 0, .2);
+    color: orange;
+}
+
+header{
+    position: fixed;
+    background: #333;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem;
+}
+
+header .logo{
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color:#ffff;
+    text-transform: uppercase;
+}
+
+header .logo span{
+    color: orange;
+}
+
+header .navBar a{
+    color:#ffff;
+    font-size: 1rem;
+     margin: 0 1rem;
+}
+
+header .navBar a:hover{
+     color: orange;
+}
+
+header .icons i{
+    font-size: 1rem;
+    color: #ffff;
+    cursor: pointer;
+    margin-right: 1rem;
+}
+header .icons i:hover{
+    color: orange;
+}  
+
+header .searchBarContainer{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: .8rem 1.5rem;
+    background: #333;
+    border-top: .1rem solid rgba(255,255,255,.2);
+    display: flex;
+    align-items: center;
+    z-index: 1001;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+}
+
+/*javascript*/
+
+header .searchBarContainer.active{
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+header .searchBarContainer #searchBar{
+    width: 100%;
+    padding: 1rem;
+    text-transform: none;
+    color: #333;
+    font-size: 1rem;
+    border-radius: 5rem;
+}
+
+header .searchBarContainer label{
+    color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: .5rem;
+}
+
+header .searchBarContainer label:hover{
+    color: orange;
+}
+
+
+/*trying to work on login form*/
+
+.loginFormContainer{
+    position: fixed;
+    top: -120%;
+    left: 0;
+    min-height: 100vh;
+    z-index: 10000;
+    width: 100%;
+    background: #deb07bc4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loginFormContainer.active{
+    top: 0;
+}
+
+.loginFormContainer form{
+    margin: 1rem;
+    padding: 1rem 1.5rem;
+    background: #fff;
+    width: 50rem;
+}
+
+.loginFormContainer form h3{
+    font-size: 2rem;
+    color: #444;
+    text-align: center;
+    padding: .5rem 0;
+}
+
+.loginFormContainer form .box{
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    color: #333;
+    margin: 1rem 0;
+    border: .2rem solid rgba(0, 0, 0, .3);
+    text-transform: none;
+}
+
+.loginFormContainer form .box:focus{
+    background-color: orange;
+}
+
+
+.loginFormContainer form #remember{
+    margin: .5rem 0;
+}
+
+.loginFormContainer form label{
+    font-size: 1rem;
+}
+
+.loginFormContainer form .btn{
+    display: block;
+    width: 100%;
+}
+
+.loginFormContainer form p{
+    padding: .5rem 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+.loginFormContainer form p a{
+    color: orange;
+}
+
+.loginFormContainer form p a:hover{
+    color: #333;
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+
+ .loginFormContainer #form-close{
+    position: absolute;
+    top: .5rem;
+    right: 1rem;
+    color: #fff;
+    cursor: pointer;
+ }
